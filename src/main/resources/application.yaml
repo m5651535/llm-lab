@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: llm-lab
+
+llm:
+  anthropic:
+    api-key: ${ANTHROPIC_API_KEY}
+    base-url: https://api.anthropic.com/v1
+    version: "2023-06-01"
+  openai:
+    api-key: ${OPENAI_API_KEY}
+    base-url: https://api.openai.com/v1
+
+logging:
+  level:
+    dev.drake.llmlab: DEBUG
